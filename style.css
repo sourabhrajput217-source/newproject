@@ -1,0 +1,1049 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    width:100%;
+    min-height:100vh;
+    overflow-x:hidden;
+    background:linear-gradient(180deg,#ffd6e8,#ffeaf3,#fff8fb);
+}
+
+/* ---------------- Container ---------------- */
+
+.container{
+
+    width:100%;
+
+    display:flex;
+
+    flex-direction:column;
+
+    align-items:center;
+
+    justify-content:flex-start;
+
+    padding-top:40px;
+
+    position:relative;
+
+    z-index:5;
+
+}
+
+/* ---------------- Heading ---------------- */
+
+#title{
+
+    font-size:65px;
+
+    color:#ff2d75;
+
+    margin-bottom:10px;
+
+    text-align:center;
+
+    text-shadow:0 0 20px white;
+
+}
+
+.wife{
+
+    font-size:34px;
+
+    color:#d60063;
+
+    margin-bottom:35px;
+
+}
+
+/* ---------------- Girl ---------------- */
+
+#girlSection{
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    margin-bottom:30px;
+
+}
+
+#girl{
+
+    width:320px;
+
+    max-width:90%;
+
+    border-radius:25px;
+
+    box-shadow:0 15px 40px rgba(0,0,0,.25);
+
+    transition:.5s;
+
+}
+
+#girl:hover{
+
+    transform:scale(1.03);
+
+}
+
+/* ---------------- Date ---------------- */
+
+#dateBox{
+
+    text-align:center;
+
+    margin-bottom:30px;
+
+}
+
+#dateBox h2{
+
+    font-size:55px;
+
+    color:#ff0077;
+
+}
+
+#dateBox h3{
+
+    font-size:25px;
+
+    color:#b30052;
+
+}
+
+/* ---------------- Button ---------------- */
+
+#buttonBox{
+
+    margin-bottom:40px;
+
+}
+
+#openCard{
+
+    padding:18px 45px;
+
+    border:none;
+
+    border-radius:50px;
+
+    background:#ff2f8d;
+
+    color:white;
+
+    font-size:22px;
+
+    cursor:pointer;
+
+    transition:.4s;
+
+    box-shadow:0 10px 25px rgba(255,20,147,.35);
+
+}
+
+#openCard:hover{
+
+    transform:scale(1.08);
+
+    background:#ff006e;
+
+}
+
+/* ---------------- QR ---------------- */
+
+.qrBox{
+
+    position:fixed;
+
+    right:20px;
+
+    top:20px;
+
+    width:160px;
+
+    background:#fff;
+
+    border-radius:20px;
+
+    padding:12px;
+
+    box-shadow:0 10px 25px rgba(0,0,0,.18);
+
+    z-index:999;
+
+}
+
+.qrBox img{
+
+    width:100%;
+
+    border-radius:10px;
+
+}
+
+.qrBox p{
+
+    text-align:center;
+
+    margin-top:10px;
+
+    color:#ff0077;
+
+    font-weight:bold;
+
+    font-size:15px;
+
+}
+
+.qrBox a{
+
+    text-decoration:none;
+
+}
+
+/* ---------------- Love Card ---------------- */
+
+#card{
+
+    position:fixed;
+
+    inset:0;
+
+    display:none;
+
+    justify-content:center;
+
+    align-items:center;
+
+    background:rgba(255,192,203,.7);
+
+    backdrop-filter:blur(8px);
+
+    z-index:9999;
+
+}
+
+.cardContent{
+
+    width:700px;
+
+    max-width:90%;
+
+    background:white;
+
+    border-radius:30px;
+
+    padding:40px;
+
+    text-align:center;
+
+    box-shadow:0 20px 45px rgba(0,0,0,.25);
+
+}
+
+.cardContent h1{
+
+    color:#ff0077;
+
+    margin-bottom:20px;
+
+}
+
+.cardContent p{
+
+    font-size:20px;
+
+    line-height:34px;
+
+    color:#555;
+
+}
+
+/* ---------------- Balloons ---------------- */
+
+#balloons{
+
+    position:fixed;
+
+    inset:0;
+
+    overflow:hidden;
+
+    z-index:1;
+
+}
+
+.balloon{
+
+    position:absolute;
+
+    bottom:-150px;
+
+    width:60px;
+
+    height:80px;
+
+    border-radius:50%;
+
+    animation:float 15s linear infinite;
+
+}
+
+.balloon::after{
+
+    content:"";
+
+    width:2px;
+
+    height:70px;
+
+    background:#666;
+
+    position:absolute;
+
+    left:50%;
+
+    top:80px;
+
+}
+
+.b1{left:5%;background:#ff4d6d;}
+.b2{left:15%;background:#ffb703;animation-delay:2s;}
+.b3{left:28%;background:#00c2ff;animation-delay:4s;}
+.b4{left:40%;background:#ff006e;animation-delay:6s;}
+.b5{left:52%;background:#9d4edd;animation-delay:1s;}
+.b6{left:65%;background:#06d6a0;animation-delay:5s;}
+.b7{left:78%;background:#ff85a1;animation-delay:3s;}
+.b8{left:88%;background:#90e0ef;animation-delay:7s;}
+.b9{left:95%;background:#ffd166;animation-delay:2s;}
+.b10{left:50%;background:#f72585;animation-delay:8s;}
+
+@keyframes float{
+
+    from{
+
+        transform:translateY(0);
+
+    }
+
+    to{
+
+        transform:translateY(-130vh);
+
+    }
+
+}
+
+.lovePage{
+
+background:linear-gradient(180deg,#ffd6e8,#fff);
+
+display:flex;
+
+justify-content:center;
+
+align-items:center;
+
+min-height:100vh;
+
+}
+
+.letter{
+
+width:850px;
+
+max-width:90%;
+
+background:white;
+
+padding:50px;
+
+border-radius:30px;
+
+box-shadow:0 20px 50px rgba(0,0,0,.2);
+
+text-align:center;
+
+animation:popup 1s;
+
+}
+
+.letter h1{
+
+font-size:42px;
+
+color:#ff006e;
+
+margin-bottom:30px;
+
+}
+
+.letter p{
+
+font-size:22px;
+
+line-height:42px;
+
+color:#444;
+
+white-space:pre-line;
+
+}
+
+.cake{
+
+font-size:100px;
+
+margin:30px;
+
+}
+
+.backBtn{
+
+display:inline-block;
+
+padding:15px 35px;
+
+background:#ff2f8d;
+
+color:white;
+
+text-decoration:none;
+
+border-radius:40px;
+
+font-size:20px;
+
+}
+
+.nextBtn{
+
+display:inline-block;
+
+padding:15px 35px;
+
+background:#ff2f8d;
+
+color:white;
+
+text-decoration:none;
+
+border-radius:40px;
+
+font-size:20px;
+
+}
+
+@keyframes popup{
+
+from{
+
+transform:scale(.5);
+
+opacity:0;
+
+}
+
+to{
+
+transform:scale(1);
+
+opacity:1;
+
+}
+
+}
+/* FIREWORKS */
+
+#fireworks{
+    position:fixed;
+    inset:0;
+    pointer-events:none;
+    overflow:hidden;
+    z-index:2;
+}
+
+.fire{
+
+    position:absolute;
+
+    width:8px;
+
+    height:8px;
+
+    border-radius:50%;
+
+    animation:blast 1s ease-out forwards;
+
+    box-shadow:
+    0 0 15px currentColor,
+    0 0 30px currentColor,
+    0 0 50px currentColor;
+
+}
+
+@keyframes blast{
+
+0%{
+
+transform:scale(.2);
+
+opacity:1;
+
+}
+
+100%{
+
+transform:scale(12);
+
+opacity:0;
+
+}
+
+}
+/* ================= Gallery Page ================= */
+
+.galleryPage{
+
+    background:linear-gradient(180deg,#ffd6e8,#fff0f7);
+
+    min-height:100vh;
+
+    padding:40px;
+
+    font-family:Poppins,sans-serif;
+
+}
+
+.galleryTitle{
+
+    text-align:center;
+
+    margin-bottom:40px;
+
+}
+
+.galleryTitle h1{
+
+    color:#ff0077;
+
+    font-size:50px;
+
+}
+
+.galleryTitle p{
+
+    margin-top:10px;
+
+    font-size:20px;
+
+    color:#555;
+
+}
+
+.gallery{
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+
+    gap:30px;
+
+}
+
+.photoCard{
+
+    background:white;
+
+    border-radius:25px;
+
+    padding:15px;
+
+    box-shadow:0 15px 35px rgba(0,0,0,.15);
+
+    transition:.4s;
+
+    text-align:center;
+
+}
+
+.photoCard:hover{
+
+    transform:translateY(-10px);
+
+}
+
+.photoCard img{
+
+    width:100%;
+
+    height:320px;
+
+    object-fit:cover;
+
+    border-radius:20px;
+
+}
+
+.photoCard p{
+
+    margin-top:15px;
+
+    color:#444;
+
+    font-size:18px;
+
+    line-height:30px;
+
+}
+
+.buttons{
+
+    display:flex;
+
+    justify-content:center;
+
+    gap:20px;
+
+    margin-top:50px;
+
+}
+
+.nextBtn{
+    display:inline-block;
+    padding:15px 35px;
+    background:linear-gradient(45deg,#7b2ff7,#f107a3);
+    color:white;
+    text-decoration:none;
+    border-radius:40px;
+    font-size:20px;
+    font-weight:600;
+    transition:.4s;
+    box-shadow:0 10px 25px rgba(123,47,247,.4);
+}
+
+.nextBtn:hover{
+    transform:translateY(-4px) scale(1.05);
+    box-shadow:0 15px 35px rgba(123,47,247,.6);
+}
+.agreementPage{
+
+background:#ffd6e8;
+
+text-align:center;
+
+padding:30px;
+
+}
+
+.agreementPage h1{
+
+color:#ff0077;
+
+margin-bottom:20px;
+
+}
+
+iframe{
+
+border:none;
+
+border-radius:20px;
+
+box-shadow:0 10px 30px rgba(0,0,0,.25);
+
+}
+
+.backBtn{
+
+display:inline-block;
+
+margin-top:25px;
+
+padding:15px 35px;
+
+background:#ff0077;
+
+color:white;
+
+text-decoration:none;
+
+border-radius:40px;
+
+font-size:20px;
+
+transition:.3s;
+
+}
+
+.backBtn:hover{
+
+transform:scale(1.08);
+
+}
+/* ==============================
+        RESPONSIVE CSS
+============================== */
+
+/* Images */
+img{
+    max-width:100%;
+    height:auto;
+}
+
+/* Tablet */
+@media (max-width:992px){
+
+.container{
+    padding:30px 20px;
+}
+
+#title{
+    font-size:48px;
+}
+
+.wife{
+    font-size:28px;
+}
+
+#girl{
+    width:260px;
+}
+
+#dateBox h2{
+    font-size:42px;
+}
+
+#dateBox h3{
+    font-size:22px;
+}
+
+.gallery{
+    grid-template-columns:repeat(2,1fr);
+}
+
+.qrBox{
+    width:130px;
+    right:10px;
+    top:10px;
+}
+
+}
+
+/* Mobile */
+@media (max-width:768px){
+
+body{
+    overflow-x:hidden;
+}
+
+.container{
+    padding:20px 15px;
+}
+
+#title{
+    font-size:34px;
+    line-height:42px;
+}
+
+.wife{
+    font-size:20px;
+    text-align:center;
+    margin-bottom:20px;
+}
+
+#girl{
+    width:220px;
+}
+
+#girl:hover{
+    transform:none;
+}
+
+#dateBox h2{
+    font-size:34px;
+}
+
+#dateBox h3{
+    font-size:18px;
+}
+
+#buttonBox{
+    width:100%;
+    display:flex;
+    justify-content:center;
+}
+
+.loveBtn,
+#openCard,
+.backBtn,
+.nextBtn{
+
+    width:90%;
+    max-width:320px;
+
+    font-size:18px;
+
+    padding:15px;
+
+    text-align:center;
+
+}
+
+.cardContent{
+
+    width:95%;
+
+    padding:25px;
+
+}
+
+.cardContent h1{
+
+    font-size:28px;
+
+}
+
+.cardContent p{
+
+    font-size:17px;
+
+    line-height:30px;
+
+}
+
+.letter{
+
+    width:95%;
+
+    padding:20px;
+
+}
+
+.letter h1{
+
+    font-size:28px;
+
+}
+
+.letter p{
+
+    font-size:17px;
+
+    line-height:30px;
+
+}
+
+.galleryPage{
+
+    padding:20px;
+
+}
+
+.galleryTitle h1{
+
+    font-size:32px;
+
+}
+
+.galleryTitle p{
+
+    font-size:16px;
+
+}
+
+.gallery{
+
+    grid-template-columns:1fr;
+
+    gap:20px;
+
+}
+
+.photoCard{
+
+    padding:12px;
+
+}
+
+.photoCard img{
+
+    height:auto;
+
+}
+
+.photoCard p{
+
+    font-size:16px;
+
+    line-height:28px;
+
+}
+
+.buttons{
+
+    flex-direction:column;
+
+    align-items:center;
+
+}
+
+.qrBox{
+
+    position:relative;
+
+    margin:20px auto;
+
+    right:auto;
+
+    top:auto;
+
+    width:150px;
+
+}
+
+iframe{
+
+    width:100%;
+
+    height:70vh;
+
+}
+
+.balloon{
+
+    width:40px;
+
+    height:55px;
+
+}
+
+.balloon::after{
+
+    height:45px;
+
+    top:55px;
+
+}
+
+}
+
+/* Small Mobile */
+
+@media (max-width:480px){
+
+#title{
+
+    font-size:28px;
+
+}
+
+.wife{
+
+    font-size:18px;
+
+}
+
+#girl{
+
+    width:180px;
+
+}
+
+#dateBox h2{
+
+    font-size:28px;
+
+}
+
+#dateBox h3{
+
+    font-size:16px;
+
+}
+
+.cardContent{
+
+    padding:18px;
+
+}
+
+.cardContent h1{
+
+    font-size:24px;
+
+}
+
+.cardContent p{
+
+    font-size:15px;
+
+    line-height:26px;
+
+}
+
+.letter{
+
+    padding:18px;
+
+}
+
+.letter h1{
+
+    font-size:24px;
+
+}
+
+.letter p{
+
+    font-size:15px;
+
+    line-height:28px;
+
+}
+
+.galleryTitle h1{
+
+    font-size:26px;
+
+}
+
+.galleryTitle p{
+
+    font-size:15px;
+
+}
+
+.photoCard p{
+
+    font-size:15px;
+
+}
+
+.backBtn,
+.nextBtn,
+.loveBtn,
+#openCard{
+
+    font-size:16px;
+
+    padding:14px;
+
+}
+
+iframe{
+
+    height:60vh;
+
+}
+
+}

@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Happy Birthday My Wife ❤️</title>
+
+    <meta name="description"
+        content="A Special Birthday Surprise For My Beautiful Wife ❤️">
+
+    <meta name="theme-color" content="#ffd6e8">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+</head>
+<body>
+
+<!-- Floating Balloons -->
+<div id="balloons">
+    <div class="balloon b1"></div>
+    <div class="balloon b2"></div>
+    <div class="balloon b3"></div>
+    <div class="balloon b4"></div>
+    <div class="balloon b5"></div>
+    <div class="balloon b6"></div>
+    <div class="balloon b7"></div>
+    <div class="balloon b8"></div>
+    <div class="balloon b9"></div>
+    <div class="balloon b10"></div>
+</div>
+
+<!-- Stars -->
+<div id="stars"></div>
+
+<!-- Sparkles -->
+<div id="sparkles">
+    <div id="fireworks">
+
+    </div>
+</div>
+
+<!-- QR -->
+<div class="qrBox">
+    <a href="https://open.spotify.com/playlist/YOUR_PLAYLIST_LINK" target="_blank">
+        <img src="images/qrcode_369760654_7fb5d16f07d7e09699e55df53311abf1.png">
+        <p>🎵 Listen Our Playlist ❤️</p>
+    </a>
+</div>
+
+<!-- Main Container -->
+
+<div class="container">
+
+    <h1 id="title">
+        Happy Birthday ❤️
+    </h1>
+
+    <h2 class="wife">
+        My Beautiful Wife ❤️
+    </h2>
+
+    <div id="girlSection">
+
+        <img id="girl"
+        src="images/file_0000000022b4720bb9bf262eb6532d2d.png">
+
+    </div>
+
+    <div id="dateBox">
+
+        <h2>28 July</h2>
+
+        <h3>Special Day For Me ❤️</h3>
+
+    </div>
+
+<div id="buttonBox">
+
+    <button class="loveBtn" onclick="window.location.href='index2.html'">
+        ❤️ Click Here My Wife ❤️
+    </button>
+
+</div>
+
+</div>
+
+<!-- Love Card -->
+
+<div id="card">
+
+<div class="cardContent">
+
+<h1>Love You My Wife ❤️</h1>
+
+<p>
+
+My Dear Wife ❤️
+
+Happy Birthday ❤️
+
+You are my happiness.
+
+You are my everything.
+
+I Love You Forever ❤️
+
+</p>
+
+<div class="cake">
+
+<div class="candle">
+
+<div class="flame"></div>
+
+</div>
+
+<div class="cakeTop"></div>
+
+<div class="cakeBottom"></div>
+
+</div>
+
+</div>
+
+</div>
+<script>
+
+const fireworks = document.getElementById("fireworks");
+
+function createFirework(){
+
+    const fire = document.createElement("span");
+
+    fire.classList.add("fire");
+
+    fire.style.left = Math.random()*100+"vw";
+
+    fire.style.top = Math.random()*60+"vh";
+
+    fire.style.background =
+    `hsl(${Math.random()*360},100%,60%)`;
+
+    fireworks.appendChild(fire);
+
+    setTimeout(()=>{
+        fire.remove();
+    },1000);
+
+}
+
+setInterval(createFirework,350);
+
+</script>
+</body>
+</head>
+</html>
